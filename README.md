@@ -1,6 +1,8 @@
 # dsh-memory-plugin
 
-> v0.2.2：面向 DSH **≥0.2.0**（在 **0.2.0-rc.1**、**0.2.0-rc.2** 与 **0.2.1-rc.2**、Node.js 24 验证）；不等于已验证所有 DSH 版本。0.1.x 旧宿主不再支持。
+> v0.2.3：面向 DSH **≥0.2.0**（在 **0.2.0-rc.1**、**0.2.0-rc.2** 与 **0.2.1-rc.2**、Node.js 24 验证）；不等于已验证所有 DSH 版本。0.1.x 旧宿主不再支持。本版为许可证变更版（MIT → MITNC-1.0），运行代码与 0.2.2 逐字节相同。
+
+> 0.2.3: license-only release — MIT → [MITNC-1.0](LICENSE) (MIT + NO CLAUDE). Runtime files are byte-identical to 0.2.2.
 
 > 0.2.2: re-verified against DSH **0.2.1-rc.2** — runtime files byte-identical to 0.2.0/0.2.1. Diffed every host API the plugin touches (`agent/created`, `session/event` shapes, `append(…,{surfaceOp})`, `pre-step` waterfall, `surface`, V4 admission, `form:'recall'`): all unchanged; `SESSION_FORMAT_VERSION` stays 4. The boot gate evaluates `engines.dsh` with `includePrerelease`, so `>=0.2.0-rc.1 <0.3.0-0` already admits 0.2.1-rc.2. Host harness default moves to `0.2.1-rc.2`. The experimental `appendPluginRecord` API is gated to `packages/experimental/` callers only and is intentionally not adopted.
 > 0.2.2：针对 DSH **0.2.1-rc.2** 重新核验——运行件与 0.2.0/0.2.1 逐字节相同。逐文件比对了插件依赖的每个宿主 API（`agent/created`、`session/event` 形状、`append(…,{surfaceOp})`、`pre-step` waterfall、`surface`、V4 admission、`form:'recall'`）：全部未变；`SESSION_FORMAT_VERSION` 仍为 4（无 v4→v5 迁移）。boot 闸门用 `includePrerelease` 评估 `engines.dsh`，故现有 `>=0.2.0-rc.1 <0.3.0-0` 已放行 0.2.1-rc.2。可选宿主集成默认期望版本改为 `0.2.1-rc.2`。实验性 `appendPluginRecord`/`pluginRecordOf` 仅限 `packages/experimental/` 调用，本插件有意不采用。

@@ -1,8 +1,9 @@
 # 版本记录
 
-## 未发布 — 2026-12-21 · 许可证变更
+## 0.2.3 — 2026-12-21 · 许可证变更
 
-- 许可证由 MIT 改为 **MITNC-1.0（MIT + NO CLAUDE）**：替换 `LICENSE`，`package.json` 的 `license` 改为 `SEE LICENSE IN LICENSE`，README 中英文许可节同步。运行代码零改动。0.2.2 及以前版本仍按 MIT 授权。
+- 许可证由 MIT 改为 **MITNC-1.0（MIT + NO CLAUDE）**：替换 `LICENSE`，`package.json` 的 `license` 改为 `SEE LICENSE IN LICENSE`，README 中英文许可节同步。运行代码零改动（`index.js`/`save.js`/`timer.js` 与 0.2.2 逐字节相同）。0.2.2 及以前版本仍按 MIT 授权。
+- 本版为 GitHub 发布（v0.2.3，无 npm 包；npm 上的 `dsh-memory-plugin` 为第三方同名包，与本项目无关）。
 
 ## 0.2.2 — 2026-10-19
 
