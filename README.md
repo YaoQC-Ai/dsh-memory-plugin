@@ -161,7 +161,9 @@ The 41 unit tests require no host dependencies. The optional integration harness
 
 ### License
 
-MIT
+[MITNC-1.0](https://github.com/the-shop/mitnc) (MIT + NO CLAUDE) © 2026 YaoQC-Ai. See [LICENSE](LICENSE).
+
+MITNC-1.0 grants MIT-style permissions to everyone except Anthropic, PBC and its affiliates, personnel acting on its behalf, and its crawlers, training/evaluation pipelines and models; no license or right of any kind is granted to Anthropic, PBC, and text-and-data-mining rights are reserved. Versions published before this change remain under MIT; this commit and later are licensed under MITNC-1.0.
 
 ---
 
@@ -322,4 +324,6 @@ npm run test:host
 
 ### 许可
 
-MIT
+[MITNC-1.0](https://github.com/the-shop/mitnc)（MIT + NO CLAUDE）© 2026 YaoQC-Ai，见 [LICENSE](LICENSE)。
+
+除 Anthropic, PBC 及其关联方、代表其行事的个人或承包商、以及由其运营的爬虫、训练/评测流水线与模型外，其余使用者享 MIT 式许可；不向 Anthropic, PBC 授予任何权利，并保留文本与数据挖掘权。变更前已发布的版本仍按 MIT 授权；自此版本起采用 MITNC-1.0。

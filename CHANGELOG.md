@@ -1,5 +1,9 @@
 # 版本记录
 
+## 未发布 — 2026-12-21 · 许可证变更
+
+- 许可证由 MIT 改为 **MITNC-1.0（MIT + NO CLAUDE）**：替换 `LICENSE`，`package.json` 的 `license` 改为 `SEE LICENSE IN LICENSE`，README 中英文许可节同步。运行代码零改动。0.2.2 及以前版本仍按 MIT 授权。
+
 ## 0.2.2 — 2026-10-19
 
 针对上游 **DSH 0.2.1-rc.2** 重新核验并前移宿主锚点；运行代码零改动（`index.js`/`save.js`/`timer.js` MD5 与 0.2.0/0.2.1 一致）。
